@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+.venv_*/
+
+# Cache
+.cache/
+
+# Logs
+logs/
+
+# Output
+output/
+artifacts/
+submissions/
+
+# Model
+*.zip
+*.safetensors
+*.joblib
+*.pkl
+*.pt
+*.pth
+*.ckpt
+
+# Data
+data/
+
+# Model cache
+model30_submission/cache/

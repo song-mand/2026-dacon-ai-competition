@@ -1,0 +1,1406 @@
+{
+  "rows": 70000,
+  "macro_f1": 0.7714082429291905,
+  "domains": {
+    "sim": {
+      "rows": 64975,
+      "accuracy": 0.7672181608310888,
+      "macro_f1": 0.7750799007605247,
+      "per_class": [
+        {
+          "action": "read_file",
+          "support": 7966,
+          "precision": 0.5283018867924528,
+          "recall": 0.5799648506151143,
+          "f1": 0.5529292083059063
+        },
+        {
+          "action": "grep_search",
+          "support": 9362,
+          "precision": 0.6805940095645607,
+          "recall": 0.5776543473616749,
+          "f1": 0.6249133348740467
+        },
+        {
+          "action": "list_directory",
+          "support": 4220,
+          "precision": 0.4336989032901296,
+          "recall": 0.6184834123222749,
+          "f1": 0.5098652080484469
+        },
+        {
+          "action": "glob_pattern",
+          "support": 5195,
+          "precision": 0.7462834489593657,
+          "recall": 0.5797882579403273,
+          "f1": 0.6525836854078648
+        },
+        {
+          "action": "edit_file",
+          "support": 10289,
+          "precision": 0.9873884361660846,
+          "recall": 0.9892117795704151,
+          "f1": 0.9882992668835268
+        },
+        {
+          "action": "write_file",
+          "support": 1403,
+          "precision": 0.9978601997146933,
+          "recall": 0.9971489665003563,
+          "f1": 0.9975044563279858
+        },
+        {
+          "action": "apply_patch",
+          "support": 4632,
+          "precision": 0.9762777657968514,
+          "recall": 0.9773316062176166,
+          "f1": 0.9768044017693387
+        },
+        {
+          "action": "run_bash",
+          "support": 4572,
+          "precision": 0.8570441988950276,
+          "recall": 0.8143044619422573,
+          "f1": 0.8351278600269179
+        },
+        {
+          "action": "run_tests",
+          "support": 4230,
+          "precision": 0.805346884666372,
+          "recall": 0.8617021276595744,
+          "f1": 0.832571950662403
+        },
+        {
+          "action": "lint_or_typecheck",
+          "support": 2002,
+          "precision": 0.7105126877265665,
+          "recall": 0.6853146853146853,
+          "f1": 0.6976862445969998
+        },
+        {
+          "action": "ask_user",
+          "support": 2607,
+          "precision": 0.7406462585034014,
+          "recall": 0.6682009973149213,
+          "f1": 0.7025610002016536
+        },
+        {
+          "action": "plan_task",
+          "support": 2510,
+          "precision": 0.7013274336283186,
+          "recall": 0.7577689243027889,
+          "f1": 0.7284565300651091
+        },
+        {
+          "action": "web_search",
+          "support": 1155,
+          "precision": 0.7419898819561551,
+          "recall": 0.7619047619047619,
+          "f1": 0.7518154634771466
+        },
+        {
+          "action": "respond_only",
+          "support": 4832,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      ],
+      "top_confusions": [
+        {
+          "true": "grep_search",
+          "predicted": "read_file",
+          "count": 2320,
+          "true_class_rate": 0.2478102969450972
+        },
+        {
+          "true": "read_file",
+          "predicted": "list_directory",
+          "count": 1448,
+          "true_class_rate": 0.18177253326638212
+        },
+        {
+          "true": "read_file",
+          "predicted": "grep_search",
+          "count": 1439,
+          "true_class_rate": 0.1806427316093397
+        },
+        {
+          "true": "grep_search",
+          "predicted": "list_directory",
+          "count": 1229,
+          "true_class_rate": 0.1312753685110019
+        },
+        {
+          "true": "list_directory",
+          "predicted": "read_file",
+          "count": 945,
+          "true_class_rate": 0.22393364928909953
+        },
+        {
+          "true": "glob_pattern",
+          "predicted": "read_file",
+          "count": 849,
+          "true_class_rate": 0.16342637151106834
+        },
+        {
+          "true": "glob_pattern",
+          "predicted": "list_directory",
+          "count": 725,
+          "true_class_rate": 0.1395572666025024
+        },
+        {
+          "true": "ask_user",
+          "predicted": "plan_task",
+          "count": 679,
+          "true_class_rate": 0.26045262754123516
+        },
+        {
+          "true": "glob_pattern",
+          "predicted": "grep_search",
+          "count": 603,
+          "true_class_rate": 0.11607314725697786
+        },
+        {
+          "true": "run_bash",
+          "predicted": "run_tests",
+          "count": 512,
+          "true_class_rate": 0.11198600174978128
+        },
+        {
+          "true": "list_directory",
+          "predicted": "grep_search",
+          "count": 484,
+          "true_class_rate": 0.11469194312796209
+        },
+        {
+          "true": "plan_task",
+          "predicted": "ask_user",
+          "count": 468,
+          "true_class_rate": 0.18645418326693228
+        },
+        {
+          "true": "read_file",
+          "predicted": "glob_pattern",
+          "count": 447,
+          "true_class_rate": 0.05611348229977404
+        },
+        {
+          "true": "grep_search",
+          "predicted": "glob_pattern",
+          "count": 397,
+          "true_class_rate": 0.0424054689168981
+        },
+        {
+          "true": "lint_or_typecheck",
+          "predicted": "run_tests",
+          "count": 361,
+          "true_class_rate": 0.18031968031968032
+        },
+        {
+          "true": "run_tests",
+          "predicted": "run_bash",
+          "count": 346,
+          "true_class_rate": 0.0817966903073286
+        },
+        {
+          "true": "run_bash",
+          "predicted": "lint_or_typecheck",
+          "count": 327,
+          "true_class_rate": 0.07152230971128609
+        },
+        {
+          "true": "lint_or_typecheck",
+          "predicted": "run_bash",
+          "count": 267,
+          "true_class_rate": 0.13336663336663337
+        },
+        {
+          "true": "run_tests",
+          "predicted": "lint_or_typecheck",
+          "count": 230,
+          "true_class_rate": 0.054373522458628844
+        },
+        {
+          "true": "list_directory",
+          "predicted": "glob_pattern",
+          "count": 177,
+          "true_class_rate": 0.04194312796208531
+        },
+        {
+          "true": "ask_user",
+          "predicted": "web_search",
+          "count": 175,
+          "true_class_rate": 0.06712696586114307
+        },
+        {
+          "true": "web_search",
+          "predicted": "ask_user",
+          "count": 139,
+          "true_class_rate": 0.12034632034632034
+        },
+        {
+          "true": "web_search",
+          "predicted": "plan_task",
+          "count": 130,
+          "true_class_rate": 0.11255411255411256
+        },
+        {
+          "true": "plan_task",
+          "predicted": "web_search",
+          "count": 129,
+          "true_class_rate": 0.05139442231075697
+        },
+        {
+          "true": "edit_file",
+          "predicted": "apply_patch",
+          "count": 106,
+          "true_class_rate": 0.010302264554378462
+        },
+        {
+          "true": "apply_patch",
+          "predicted": "edit_file",
+          "count": 105,
+          "true_class_rate": 0.02266839378238342
+        },
+        {
+          "true": "read_file",
+          "predicted": "edit_file",
+          "count": 4,
+          "true_class_rate": 0.0005021340697966357
+        },
+        {
+          "true": "read_file",
+          "predicted": "run_bash",
+          "count": 4,
+          "true_class_rate": 0.0005021340697966357
+        },
+        {
+          "true": "run_bash",
+          "predicted": "read_file",
+          "count": 4,
+          "true_class_rate": 0.0008748906386701663
+        },
+        {
+          "true": "web_search",
+          "predicted": "edit_file",
+          "count": 4,
+          "true_class_rate": 0.003463203463203463
+        }
+      ],
+      "profile": {
+        "rows": 64975,
+        "accuracy": 0.7672181608310888,
+        "turn": {
+          "mean": 5.354644093882262,
+          "correct_mean": 5.586880641925777,
+          "wrong_mean": 4.589223140495868,
+          "p25": 3.0,
+          "p50": 5.0,
+          "p75": 7.0
+        },
+        "prompt_chars": {
+          "mean": 61.662023855328975,
+          "correct_mean": 61.03334002006018,
+          "wrong_mean": 63.734082644628096,
+          "p25": 38.0,
+          "p50": 57.0,
+          "p75": 77.0
+        },
+        "history_actions": {
+          "mean": 3.53772989611389,
+          "correct_mean": 3.7246740220661985,
+          "wrong_mean": 2.9215867768595043,
+          "p25": 2.0,
+          "p50": 4.0,
+          "p75": 6.0
+        },
+        "budget_tokens": {
+          "mean": 91399.08266256252,
+          "correct_mean": 91097.80519558676,
+          "wrong_mean": 92392.0533553719,
+          "p25": 43057.5,
+          "p50": 93033.0,
+          "p75": 136098.5
+        },
+        "confidence_margin": {
+          "mean": 2.352660655975342,
+          "correct_mean": 2.796107292175293,
+          "wrong_mean": 0.8911190629005432,
+          "p25": 0.790290117263794,
+          "p50": 2.066969394683838,
+          "p75": 3.5528008937835693
+        }
+      }
+    },
+    "au": {
+      "rows": 5025,
+      "accuracy": 0.7261691542288558,
+      "macro_f1": 0.649928964304091,
+      "per_class": [
+        {
+          "action": "read_file",
+          "support": 1291,
+          "precision": 0.863,
+          "recall": 0.6684740511231604,
+          "f1": 0.7533828022697512
+        },
+        {
+          "action": "grep_search",
+          "support": 550,
+          "precision": 0.601010101010101,
+          "recall": 0.649090909090909,
+          "f1": 0.6241258741258742
+        },
+        {
+          "action": "list_directory",
+          "support": 109,
+          "precision": 0.2192513368983957,
+          "recall": 0.7522935779816514,
+          "f1": 0.33954451345755693
+        },
+        {
+          "action": "glob_pattern",
+          "support": 89,
+          "precision": 0.028169014084507043,
+          "recall": 0.02247191011235955,
+          "f1": 0.025
+        },
+        {
+          "action": "edit_file",
+          "support": 882,
+          "precision": 0.8654467168998924,
+          "recall": 0.9115646258503401,
+          "f1": 0.8879072335726118
+        },
+        {
+          "action": "write_file",
+          "support": 78,
+          "precision": 1.0,
+          "recall": 0.9871794871794872,
+          "f1": 0.9935483870967742
+        },
+        {
+          "action": "apply_patch",
+          "support": 191,
+          "precision": 0.48,
+          "recall": 0.3769633507853403,
+          "f1": 0.4222873900293255
+        },
+        {
+          "action": "run_bash",
+          "support": 496,
+          "precision": 0.842391304347826,
+          "recall": 0.625,
+          "f1": 0.7175925925925926
+        },
+        {
+          "action": "run_tests",
+          "support": 331,
+          "precision": 0.5693581780538303,
+          "recall": 0.8308157099697885,
+          "f1": 0.6756756756756757
+        },
+        {
+          "action": "lint_or_typecheck",
+          "support": 281,
+          "precision": 0.8352941176470589,
+          "recall": 0.7580071174377224,
+          "f1": 0.7947761194029851
+        },
+        {
+          "action": "ask_user",
+          "support": 94,
+          "precision": 0.5797101449275363,
+          "recall": 0.425531914893617,
+          "f1": 0.49079754601226994
+        },
+        {
+          "action": "plan_task",
+          "support": 169,
+          "precision": 0.7096774193548387,
+          "recall": 0.7810650887573964,
+          "f1": 0.7436619718309859
+        },
+        {
+          "action": "web_search",
+          "support": 118,
+          "precision": 0.6178861788617886,
+          "recall": 0.6440677966101694,
+          "f1": 0.6307053941908713
+        },
+        {
+          "action": "respond_only",
+          "support": 346,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      ],
+      "top_confusions": [
+        {
+          "true": "read_file",
+          "predicted": "grep_search",
+          "count": 194,
+          "true_class_rate": 0.15027110766847404
+        },
+        {
+          "true": "read_file",
+          "predicted": "list_directory",
+          "count": 175,
+          "true_class_rate": 0.13555383423702555
+        },
+        {
+          "true": "run_bash",
+          "predicted": "run_tests",
+          "count": 164,
+          "true_class_rate": 0.33064516129032256
+        },
+        {
+          "true": "apply_patch",
+          "predicted": "edit_file",
+          "count": 119,
+          "true_class_rate": 0.6230366492146597
+        },
+        {
+          "true": "grep_search",
+          "predicted": "read_file",
+          "count": 99,
+          "true_class_rate": 0.18
+        },
+        {
+          "true": "grep_search",
+          "predicted": "list_directory",
+          "count": 81,
+          "true_class_rate": 0.14727272727272728
+        },
+        {
+          "true": "edit_file",
+          "predicted": "apply_patch",
+          "count": 77,
+          "true_class_rate": 0.0873015873015873
+        },
+        {
+          "true": "read_file",
+          "predicted": "glob_pattern",
+          "count": 54,
+          "true_class_rate": 0.041828040278853604
+        },
+        {
+          "true": "lint_or_typecheck",
+          "predicted": "run_tests",
+          "count": 44,
+          "true_class_rate": 0.15658362989323843
+        },
+        {
+          "true": "run_tests",
+          "predicted": "run_bash",
+          "count": 35,
+          "true_class_rate": 0.10574018126888217
+        },
+        {
+          "true": "glob_pattern",
+          "predicted": "list_directory",
+          "count": 34,
+          "true_class_rate": 0.38202247191011235
+        },
+        {
+          "true": "glob_pattern",
+          "predicted": "grep_search",
+          "count": 32,
+          "true_class_rate": 0.3595505617977528
+        },
+        {
+          "true": "ask_user",
+          "predicted": "plan_task",
+          "count": 30,
+          "true_class_rate": 0.3191489361702128
+        },
+        {
+          "true": "plan_task",
+          "predicted": "web_search",
+          "count": 25,
+          "true_class_rate": 0.14792899408284024
+        },
+        {
+          "true": "run_bash",
+          "predicted": "lint_or_typecheck",
+          "count": 22,
+          "true_class_rate": 0.04435483870967742
+        },
+        {
+          "true": "lint_or_typecheck",
+          "predicted": "run_bash",
+          "count": 22,
+          "true_class_rate": 0.07829181494661921
+        },
+        {
+          "true": "ask_user",
+          "predicted": "web_search",
+          "count": 22,
+          "true_class_rate": 0.23404255319148937
+        },
+        {
+          "true": "web_search",
+          "predicted": "plan_task",
+          "count": 22,
+          "true_class_rate": 0.1864406779661017
+        },
+        {
+          "true": "glob_pattern",
+          "predicted": "read_file",
+          "count": 21,
+          "true_class_rate": 0.23595505617977527
+        },
+        {
+          "true": "run_tests",
+          "predicted": "lint_or_typecheck",
+          "count": 19,
+          "true_class_rate": 0.05740181268882175
+        },
+        {
+          "true": "web_search",
+          "predicted": "ask_user",
+          "count": 18,
+          "true_class_rate": 0.15254237288135594
+        },
+        {
+          "true": "list_directory",
+          "predicted": "read_file",
+          "count": 14,
+          "true_class_rate": 0.12844036697247707
+        },
+        {
+          "true": "grep_search",
+          "predicted": "glob_pattern",
+          "count": 11,
+          "true_class_rate": 0.02
+        },
+        {
+          "true": "plan_task",
+          "predicted": "ask_user",
+          "count": 11,
+          "true_class_rate": 0.0650887573964497
+        },
+        {
+          "true": "list_directory",
+          "predicted": "grep_search",
+          "count": 9,
+          "true_class_rate": 0.08256880733944955
+        },
+        {
+          "true": "list_directory",
+          "predicted": "glob_pattern",
+          "count": 4,
+          "true_class_rate": 0.03669724770642202
+        },
+        {
+          "true": "read_file",
+          "predicted": "edit_file",
+          "count": 3,
+          "true_class_rate": 0.0023237800154918666
+        },
+        {
+          "true": "web_search",
+          "predicted": "list_directory",
+          "count": 2,
+          "true_class_rate": 0.01694915254237288
+        },
+        {
+          "true": "read_file",
+          "predicted": "run_bash",
+          "count": 1,
+          "true_class_rate": 0.000774593338497289
+        },
+        {
+          "true": "read_file",
+          "predicted": "lint_or_typecheck",
+          "count": 1,
+          "true_class_rate": 0.000774593338497289
+        }
+      ],
+      "profile": {
+        "rows": 5025,
+        "accuracy": 0.7261691542288558,
+        "turn": {
+          "mean": 3.719402985074627,
+          "correct_mean": 3.825705672787065,
+          "wrong_mean": 3.4375,
+          "p25": 2.0,
+          "p50": 3.0,
+          "p75": 5.0
+        },
+        "prompt_chars": {
+          "mean": 51.90905472636816,
+          "correct_mean": 50.58015894765689,
+          "wrong_mean": 55.43313953488372,
+          "p25": 30.0,
+          "p50": 46.0,
+          "p75": 67.0
+        },
+        "history_actions": {
+          "mean": 2.520995024875622,
+          "correct_mean": 2.607015620718005,
+          "wrong_mean": 2.292877906976744,
+          "p25": 1.0,
+          "p50": 2.0,
+          "p75": 4.0
+        },
+        "budget_tokens": {
+          "mean": 105880.5168159204,
+          "correct_mean": 106350.23074815018,
+          "wrong_mean": 104634.88735465116,
+          "p25": 66001.0,
+          "p50": 110000.0,
+          "p75": 150000.0
+        },
+        "confidence_margin": {
+          "mean": 1.8325520753860474,
+          "correct_mean": 2.1861214637756348,
+          "wrong_mean": 0.894925057888031,
+          "p25": 0.5922257900238037,
+          "p50": 1.320465087890625,
+          "p75": 2.502033233642578
+        }
+      }
+    }
+  },
+  "prior_shift": [
+    {
+      "action": "read_file",
+      "sim_count": 7966,
+      "au_count": 1291,
+      "sim_rate": 0.12260100038476338,
+      "au_rate": 0.2569154228855721,
+      "au_to_sim_ratio": 2.0955409994966168
+    },
+    {
+      "action": "grep_search",
+      "sim_count": 9362,
+      "au_count": 550,
+      "sim_rate": 0.1440861869949981,
+      "au_rate": 0.10945273631840796,
+      "au_to_sim_ratio": 0.7596337900329584
+    },
+    {
+      "action": "list_directory",
+      "sim_count": 4220,
+      "au_count": 109,
+      "sim_rate": 0.06494805694497884,
+      "au_rate": 0.021691542288557214,
+      "au_to_sim_ratio": 0.3339829289571102
+    },
+    {
+      "action": "glob_pattern",
+      "sim_count": 5195,
+      "au_count": 89,
+      "sim_rate": 0.07995382839553675,
+      "au_rate": 0.01771144278606965,
+      "au_to_sim_ratio": 0.22152088450911944
+    },
+    {
+      "action": "edit_file",
+      "sim_count": 10289,
+      "au_count": 882,
+      "sim_rate": 0.1583532127741439,
+      "au_rate": 0.1755223880597015,
+      "au_to_sim_ratio": 1.1084232835240648
+    },
+    {
+      "action": "write_file",
+      "sim_count": 1403,
+      "au_count": 78,
+      "sim_rate": 0.0215929203539823,
+      "au_rate": 0.015522388059701492,
+      "au_to_sim_ratio": 0.7188646929287986
+    },
+    {
+      "action": "apply_patch",
+      "sim_count": 4632,
+      "au_count": 191,
+      "sim_rate": 0.07128895729126587,
+      "au_rate": 0.03800995024875622,
+      "au_to_sim_ratio": 0.5331814588542606
+    },
+    {
+      "action": "run_bash",
+      "sim_count": 4572,
+      "au_count": 496,
+      "sim_rate": 0.07036552520200078,
+      "au_rate": 0.09870646766169154,
+      "au_to_sim_ratio": 1.4027674401396342
+    },
+    {
+      "action": "run_tests",
+      "sim_count": 4230,
+      "au_count": 331,
+      "sim_rate": 0.0651019622931897,
+      "au_rate": 0.06587064676616916,
+      "au_to_sim_ratio": 1.0118073932935794
+    },
+    {
+      "action": "lint_or_typecheck",
+      "sim_count": 2002,
+      "au_count": 281,
+      "sim_rate": 0.030811850711812236,
+      "au_rate": 0.05592039800995025,
+      "au_to_sim_ratio": 1.8148990313169417
+    },
+    {
+      "action": "ask_user",
+      "sim_count": 2607,
+      "au_count": 94,
+      "sim_rate": 0.04012312427856868,
+      "au_rate": 0.018706467661691543,
+      "au_to_sim_ratio": 0.46622659620959267
+    },
+    {
+      "action": "plan_task",
+      "sim_count": 2510,
+      "au_count": 169,
+      "sim_rate": 0.038630242400923435,
+      "au_rate": 0.0336318407960199,
+      "au_to_sim_ratio": 0.8706091058650967
+    },
+    {
+      "action": "web_search",
+      "sim_count": 1155,
+      "au_count": 118,
+      "sim_rate": 0.017776067718353213,
+      "au_rate": 0.023482587064676617,
+      "au_to_sim_ratio": 1.3210225926643837
+    },
+    {
+      "action": "respond_only",
+      "sim_count": 4832,
+      "au_count": 346,
+      "sim_rate": 0.07436706425548288,
+      "au_rate": 0.06885572139303482,
+      "au_to_sim_ratio": 0.9258900036242627
+    }
+  ],
+  "au_representative_errors": [
+    {
+      "true": "read_file",
+      "predicted": "grep_search",
+      "count": 194,
+      "true_class_rate": 0.15027110766847404,
+      "examples": [
+        {
+          "id": "sess_au_190682_002-step_03",
+          "prompt": "아 그럼 tfvars로 주입하는 패턴이 정석이구나 outputs도 잠깐 보자",
+          "history_actions": [
+            "read_file",
+            "web_search"
+          ],
+          "turn_index": 3,
+          "pred_minus_true_logit": 2.7954416275024414
+        },
+        {
+          "id": "sess_au_808292_003-step_03",
+          "prompt": "ok there IS a Makefile. lemme see which targets it actually defines vs what the readme claims",
+          "history_actions": [
+            "read_file",
+            "list_directory"
+          ],
+          "turn_index": 3,
+          "pred_minus_true_logit": 2.745875358581543
+        },
+        {
+          "id": "sess_au_050092_004-step_06",
+          "prompt": "go.mod에 새로 추가한 의존성 없지? 한번만 확인",
+          "history_actions": [
+            "ask_user",
+            "read_file",
+            "grep_search",
+            "edit_file",
+            "run_tests"
+          ],
+          "turn_index": 6,
+          "pred_minus_true_logit": 2.570786952972412
+        },
+        {
+          "id": "sess_au_321799_003-step_06",
+          "prompt": "도커 이미지에서 fp16 되려면 cuda 버전 맞아야 되는데 Dockerfile 베이스 뭐 쓰는지 확인",
+          "history_actions": [
+            "list_directory",
+            "read_file",
+            "edit_file",
+            "read_file",
+            "edit_file"
+          ],
+          "turn_index": 6,
+          "pred_minus_true_logit": 2.4247255325317383
+        }
+      ]
+    },
+    {
+      "true": "read_file",
+      "predicted": "list_directory",
+      "count": 175,
+      "true_class_rate": 0.13555383423702555,
+      "examples": [
+        {
+          "id": "sess_au_577567_008-step_01",
+          "prompt": "이거 뭐하는 레포야 한줄로",
+          "history_actions": [],
+          "turn_index": 1,
+          "pred_minus_true_logit": 1.726813793182373
+        },
+        {
+          "id": "sess_au_454026_000-step_01",
+          "prompt": "just got dropped onto this RN app, no idea how it's wired. what's the entry point doing?",
+          "history_actions": [],
+          "turn_index": 1,
+          "pred_minus_true_logit": 1.5461273193359375
+        },
+        {
+          "id": "sess_au_763358_002-step_01",
+          "prompt": "starting on the notifications feature. need to know what the api client looks like before i touch anything",
+          "history_actions": [],
+          "turn_index": 1,
+          "pred_minus_true_logit": 1.4898262023925781
+        },
+        {
+          "id": "sess_au_280766_002-step_01",
+          "prompt": "store 구조 좀 갈아엎으려는데 지금 어떻게 쪼개져 있는지부터",
+          "history_actions": [],
+          "turn_index": 1,
+          "pred_minus_true_logit": 1.4554433822631836
+        }
+      ]
+    },
+    {
+      "true": "run_bash",
+      "predicted": "run_tests",
+      "count": 164,
+      "true_class_rate": 0.33064516129032256,
+      "examples": [
+        {
+          "id": "sess_au_206577_004-step_05",
+          "prompt": "run a build and check git status is clean after",
+          "history_actions": [
+            "list_directory",
+            "grep_search",
+            "read_file",
+            "edit_file"
+          ],
+          "turn_index": 5,
+          "pred_minus_true_logit": 2.727271556854248
+        },
+        {
+          "id": "sess_au_116934_004-step_05",
+          "prompt": "좋아. 의존성 새로 받았으니 빌드부터 클린하게 한번 돌려줘",
+          "history_actions": [
+            "read_file",
+            "edit_file",
+            "apply_patch",
+            "grep_search"
+          ],
+          "turn_index": 5,
+          "pred_minus_true_logit": 2.4162299633026123
+        },
+        {
+          "id": "sess_au_769866_004-step_10",
+          "prompt": "기존 테스트가 옛 동작 가정하고 있었네. 일단 빌드랑 vet은 멀쩡한지부터",
+          "history_actions": [
+            "grep_search",
+            "run_bash",
+            "edit_file",
+            "apply_patch",
+            "run_bash",
+            "run_tests"
+          ],
+          "turn_index": 10,
+          "pred_minus_true_logit": 2.392984390258789
+        },
+        {
+          "id": "sess_au_946564_001-step_04",
+          "prompt": "이렇게 모델 바꿨으면 마이그레이션 만들어야 하잖아, 그거 한번 돌려줘",
+          "history_actions": [
+            "plan_task",
+            "read_file",
+            "apply_patch"
+          ],
+          "turn_index": 4,
+          "pred_minus_true_logit": 2.3060097694396973
+        }
+      ]
+    },
+    {
+      "true": "apply_patch",
+      "predicted": "edit_file",
+      "count": 119,
+      "true_class_rate": 0.6230366492146597,
+      "examples": [
+        {
+          "id": "sess_au_688222_007-step_03",
+          "prompt": "rename all those imports to get_session in one shot",
+          "history_actions": [
+            "run_bash",
+            "grep_search"
+          ],
+          "turn_index": 3,
+          "pred_minus_true_logit": 4.180419921875
+        },
+        {
+          "id": "sess_au_589795_012-step_03",
+          "prompt": "그럼 sklearn requirements에 추가하고 compute_metrics에 f1 넣어줘",
+          "history_actions": [
+            "read_file",
+            "grep_search"
+          ],
+          "turn_index": 3,
+          "pred_minus_true_logit": 3.4228515625
+        },
+        {
+          "id": "sess_au_027208_005-step_02",
+          "prompt": "거기 컨트롤러 advice랑 같이 엔트리포인트 응답코드 손봐줘",
+          "history_actions": [
+            "grep_search"
+          ],
+          "turn_index": 2,
+          "pred_minus_true_logit": 3.3681640625
+        },
+        {
+          "id": "sess_au_820844_005-step_05",
+          "prompt": "분리하자. provider랑 backend 블록 main에서 들어내고 variables 옆 동급 위치는 outputs.tf로 가긴 좀 그러니까... 그냥 variables.tf 상단에 provider 정의 옮기고 main에선 지워줘. 두 파일 같이 손대는 거니까 패치로",
+          "history_actions": [
+            "glob_pattern",
+            "list_directory",
+            "read_file",
+            "ask_user"
+          ],
+          "turn_index": 5,
+          "pred_minus_true_logit": 3.3173828125
+        }
+      ]
+    },
+    {
+      "true": "grep_search",
+      "predicted": "read_file",
+      "count": 99,
+      "true_class_rate": 0.18,
+      "examples": [
+        {
+          "id": "sess_au_485169_004-step_01",
+          "prompt": "/users/{id} returns the password hash in the response. that's a leak, found it during a pentest",
+          "history_actions": [],
+          "turn_index": 1,
+          "pred_minus_true_logit": 4.012104034423828
+        },
+        {
+          "id": "sess_au_592783_002-step_01",
+          "prompt": "App.tsx에 전역 상태가 너무 떡칠돼 있어. store로 빼야 되는데 일단 App 안에 useState가 몇 군데나 박혀있는지 보자",
+          "history_actions": [],
+          "turn_index": 1,
+          "pred_minus_true_logit": 3.8380730152130127
+        },
+        {
+          "id": "sess_au_102052_000-step_04",
+          "prompt": "replica랑 image tag 어디서 박히는지 궁금. 전체에서 image 들어간 데 찾아줘",
+          "history_actions": [
+            "list_directory",
+            "list_directory",
+            "read_file"
+          ],
+          "turn_index": 4,
+          "pred_minus_true_logit": 2.8499135971069336
+        },
+        {
+          "id": "sess_au_505762_004-step_01",
+          "prompt": "이거 왜 깨져요? users 조회하면 500 떠요",
+          "history_actions": [],
+          "turn_index": 1,
+          "pred_minus_true_logit": 2.735351800918579
+        }
+      ]
+    },
+    {
+      "true": "grep_search",
+      "predicted": "list_directory",
+      "count": 81,
+      "true_class_rate": 0.14727272727272728,
+      "examples": [
+        {
+          "id": "sess_au_476511_003-step_02",
+          "prompt": "어떤 테스트가 빨간지 메시지 보고 싶은데 어느 함수 건드리는 건지 grep으로 좀 짚어줘",
+          "history_actions": [
+            "run_tests"
+          ],
+          "turn_index": 2,
+          "pred_minus_true_logit": 1.3637828826904297
+        },
+        {
+          "id": "sess_au_806726_013-step_01",
+          "prompt": "where are the dbt model materializations configured — project yml or per model?",
+          "history_actions": [],
+          "turn_index": 1,
+          "pred_minus_true_logit": 1.278242826461792
+        },
+        {
+          "id": "sess_au_024833_001-step_02",
+          "prompt": "지금 만료 검증 로직이 코드 곳곳에 흩어져 있는지 expiry 키워드로 좀 훑어봐",
+          "history_actions": [
+            "plan_task"
+          ],
+          "turn_index": 2,
+          "pred_minus_true_logit": 1.270677089691162
+        },
+        {
+          "id": "sess_au_454525_006-step_01",
+          "prompt": "DEBUG 켜진 채로 배포된 거 같은데 settings 어떻게 돼 있는지 짚어줄래?",
+          "history_actions": [],
+          "turn_index": 1,
+          "pred_minus_true_logit": 1.2669222354888916
+        }
+      ]
+    },
+    {
+      "true": "edit_file",
+      "predicted": "apply_patch",
+      "count": 77,
+      "true_class_rate": 0.0873015873015873,
+      "examples": [
+        {
+          "id": "sess_au_555825_003-step_14",
+          "prompt": "한 개 남았네. error.rs쪽인 것 같은데 그 부분만 손봐주세요",
+          "history_actions": [
+            "apply_patch",
+            "run_bash",
+            "edit_file",
+            "run_bash",
+            "run_tests",
+            "lint_or_typecheck"
+          ],
+          "turn_index": 14,
+          "pred_minus_true_logit": 3.4197821617126465
+        },
+        {
+          "id": "sess_au_258654_003-step_02",
+          "prompt": "계획 좋다. 그럼 첫 단계대로 android/app/build.gradle에 firebase messaging 의존성 먼저 추가하자",
+          "history_actions": [
+            "plan_task"
+          ],
+          "turn_index": 2,
+          "pred_minus_true_logit": 3.3471741676330566
+        },
+        {
+          "id": "sess_au_050092_001-step_06",
+          "prompt": "어 unreachable 떴네 ㅠ 그 부분 정리해줘",
+          "history_actions": [
+            "read_file",
+            "grep_search",
+            "edit_file",
+            "edit_file",
+            "run_bash"
+          ],
+          "turn_index": 6,
+          "pred_minus_true_logit": 3.157020092010498
+        },
+        {
+          "id": "sess_au_516647_003-step_08",
+          "prompt": "package.json에 컴포넌트 버전 좀 0.4.0으로 올려줘",
+          "history_actions": [
+            "read_file",
+            "edit_file",
+            "edit_file",
+            "run_tests",
+            "apply_patch",
+            "run_tests"
+          ],
+          "turn_index": 8,
+          "pred_minus_true_logit": 3.11979341506958
+        }
+      ]
+    },
+    {
+      "true": "read_file",
+      "predicted": "glob_pattern",
+      "count": 54,
+      "true_class_rate": 0.041828040278853604,
+      "examples": [
+        {
+          "id": "sess_au_121681_001-step_03",
+          "prompt": "open that file so i can see how ParseArgs is structured",
+          "history_actions": [
+            "grep_search",
+            "grep_search"
+          ],
+          "turn_index": 3,
+          "pred_minus_true_logit": 3.256960153579712
+        },
+        {
+          "id": "sess_au_509282_005-step_03",
+          "prompt": "deployment.yaml 그 부분 직접 눈으로 보자",
+          "history_actions": [
+            "grep_search",
+            "grep_search"
+          ],
+          "turn_index": 3,
+          "pred_minus_true_logit": 3.1195969581604004
+        },
+        {
+          "id": "sess_au_910500_000-step_04",
+          "prompt": "root.go is what actually calls os.Exit with the runner's code right? double check it reads the new field",
+          "history_actions": [
+            "read_file",
+            "grep_search",
+            "edit_file"
+          ],
+          "turn_index": 4,
+          "pred_minus_true_logit": 2.74658203125
+        },
+        {
+          "id": "sess_au_067830_008-step_03",
+          "prompt": "go with the filter chain bean, less moving parts",
+          "history_actions": [
+            "grep_search",
+            "ask_user"
+          ],
+          "turn_index": 3,
+          "pred_minus_true_logit": 2.6250345706939697
+        }
+      ]
+    },
+    {
+      "true": "lint_or_typecheck",
+      "predicted": "run_tests",
+      "count": 44,
+      "true_class_rate": 0.15658362989323843,
+      "examples": [
+        {
+          "id": "sess_au_236827_004-step_04",
+          "prompt": "ok 그럼 clippy 한번 돌려줘",
+          "history_actions": [
+            "edit_file",
+            "apply_patch",
+            "grep_search"
+          ],
+          "turn_index": 4,
+          "pred_minus_true_logit": 1.6838805675506592
+        },
+        {
+          "id": "sess_au_888102_006-step_04",
+          "prompt": "이제 다시 같은 거 돌려봐요 클린하게 떨어지는지",
+          "history_actions": [
+            "lint_or_typecheck",
+            "read_file",
+            "edit_file"
+          ],
+          "turn_index": 4,
+          "pred_minus_true_logit": 1.638615608215332
+        },
+        {
+          "id": "sess_au_132067_005-step_04",
+          "prompt": "lint main again on its own",
+          "history_actions": [
+            "lint_or_typecheck",
+            "grep_search",
+            "edit_file"
+          ],
+          "turn_index": 4,
+          "pred_minus_true_logit": 1.577730417251587
+        },
+        {
+          "id": "sess_au_163639_005-step_01",
+          "prompt": "ruff is complaining somewhere in the routes dir after my last commit. run it over the source pls",
+          "history_actions": [],
+          "turn_index": 1,
+          "pred_minus_true_logit": 1.562082290649414
+        }
+      ]
+    },
+    {
+      "true": "run_tests",
+      "predicted": "run_bash",
+      "count": 35,
+      "true_class_rate": 0.10574018126888217,
+      "examples": [
+        {
+          "id": "sess_au_954024_003-step_03",
+          "prompt": "alright just run the dag tests",
+          "history_actions": [
+            "read_file",
+            "grep_search"
+          ],
+          "turn_index": 3,
+          "pred_minus_true_logit": 2.449075222015381
+        },
+        {
+          "id": "sess_au_071160_002-step_06",
+          "prompt": "모델 테스트도 돌려서 깨진 거 없나 확인",
+          "history_actions": [
+            "list_directory",
+            "grep_search",
+            "read_file",
+            "run_bash",
+            "run_bash"
+          ],
+          "turn_index": 6,
+          "pred_minus_true_logit": 2.357544183731079
+        },
+        {
+          "id": "sess_au_963684_003-step_03",
+          "prompt": "parser 패키지 테스트만 돌려봐",
+          "history_actions": [
+            "grep_search",
+            "read_file"
+          ],
+          "turn_index": 3,
+          "pred_minus_true_logit": 2.148892402648926
+        },
+        {
+          "id": "sess_au_389606_004-step_03",
+          "prompt": "한번 전체 테스트 돌려보자. 통과되는지 보고싶어",
+          "history_actions": [
+            "read_file",
+            "grep_search"
+          ],
+          "turn_index": 3,
+          "pred_minus_true_logit": 2.012028694152832
+        }
+      ]
+    },
+    {
+      "true": "glob_pattern",
+      "predicted": "list_directory",
+      "count": 34,
+      "true_class_rate": 0.38202247191011235,
+      "examples": [
+        {
+          "id": "sess_au_078464_005-step_01",
+          "prompt": "marts에 sql 모델 뭐뭐 있는지 패턴으로 한번 긁어봐",
+          "history_actions": [],
+          "turn_index": 1,
+          "pred_minus_true_logit": 1.5217480659484863
+        },
+        {
+          "id": "sess_au_748343_009-step_01",
+          "prompt": "where are all the .vue components in this project? give me the full list",
+          "history_actions": [],
+          "turn_index": 1,
+          "pred_minus_true_logit": 1.2966949939727783
+        },
+        {
+          "id": "sess_au_820844_005-step_01",
+          "prompt": "레포에 tf 파일이 몇 개나 흩어져 있는지 한눈에 보고 싶다",
+          "history_actions": [],
+          "turn_index": 1,
+          "pred_minus_true_logit": 1.1933507919311523
+        },
+        {
+          "id": "sess_au_802499_000-step_01",
+          "prompt": "where do the model defs actually live? glob me the python tree",
+          "history_actions": [],
+          "turn_index": 1,
+          "pred_minus_true_logit": 1.179961919784546
+        }
+      ]
+    },
+    {
+      "true": "glob_pattern",
+      "predicted": "grep_search",
+      "count": 32,
+      "true_class_rate": 0.3595505617977528,
+      "examples": [
+        {
+          "id": "sess_au_097137_005-step_04",
+          "prompt": "audit rows need a table. is there a migrations or sql folder?",
+          "history_actions": [
+            "grep_search",
+            "read_file",
+            "edit_file"
+          ],
+          "turn_index": 4,
+          "pred_minus_true_logit": 3.0785040855407715
+        },
+        {
+          "id": "sess_au_080355_004-step_02",
+          "prompt": "PersistentFlags 호출 패턴이 다른 cmd 파일에도 있나",
+          "history_actions": [
+            "read_file"
+          ],
+          "turn_index": 2,
+          "pred_minus_true_logit": 3.0775701999664307
+        },
+        {
+          "id": "sess_au_447173_003-step_02",
+          "prompt": "이거 말고도 자바 테스트 파일이 더 있을 텐데, 전체 테스트 파일을 패턴으로 싹 긁어봐 줄래요?",
+          "history_actions": [
+            "read_file"
+          ],
+          "turn_index": 2,
+          "pred_minus_true_logit": 3.0200674533843994
+        },
+        {
+          "id": "sess_au_296983_013-step_02",
+          "prompt": "이거 말고도 노트북에 metric 실험한 게 있을 텐데. 프로젝트 전체 노트북 파일 다 찾아봐",
+          "history_actions": [
+            "read_file"
+          ],
+          "turn_index": 2,
+          "pred_minus_true_logit": 3.003203868865967
+        }
+      ]
+    }
+  ],
+  "au_history_last_action": [
+    [
+      "read_file",
+      1218
+    ],
+    [
+      "<none>",
+      1034
+    ],
+    [
+      "edit_file",
+      768
+    ],
+    [
+      "grep_search",
+      512
+    ],
+    [
+      "run_bash",
+      373
+    ],
+    [
+      "run_tests",
+      231
+    ],
+    [
+      "lint_or_typecheck",
+      190
+    ],
+    [
+      "apply_patch",
+      167
+    ],
+    [
+      "plan_task",
+      150
+    ],
+    [
+      "web_search",
+      111
+    ],
+    [
+      "list_directory",
+      98
+    ],
+    [
+      "glob_pattern",
+      78
+    ],
+    [
+      "ask_user",
+      49
+    ],
+    [
+      "write_file",
+      46
+    ]
+  ]
+}

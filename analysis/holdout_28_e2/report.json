@@ -1,0 +1,307 @@
+{
+  "artifact": "artifacts/mdeberta_28_honest_sim_e2",
+  "rows": 12962,
+  "macro_f1": 0.7054274404198732,
+  "accuracy": 0.7059867304428329,
+  "classification_report": {
+    "read_file": {
+      "precision": 0.5018353434714211,
+      "recall": 0.5966334164588528,
+      "f1-score": 0.5451438336656224,
+      "support": 1604.0
+    },
+    "grep_search": {
+      "precision": 0.7212874908558888,
+      "recall": 0.5138092756644086,
+      "f1-score": 0.6001217285453438,
+      "support": 1919.0
+    },
+    "list_directory": {
+      "precision": 0.39723926380368096,
+      "recall": 0.6203592814371257,
+      "f1-score": 0.4843384759233287,
+      "support": 835.0
+    },
+    "glob_pattern": {
+      "precision": 0.743046357615894,
+      "recall": 0.5478515625,
+      "f1-score": 0.6306913996627319,
+      "support": 1024.0
+    },
+    "edit_file": {
+      "precision": 0.9336165693043016,
+      "recall": 0.8651574803149606,
+      "f1-score": 0.8980842911877395,
+      "support": 2032.0
+    },
+    "write_file": {
+      "precision": 0.9090909090909091,
+      "recall": 0.9803921568627451,
+      "f1-score": 0.9433962264150944,
+      "support": 255.0
+    },
+    "apply_patch": {
+      "precision": 0.7658536585365854,
+      "recall": 0.875139353400223,
+      "f1-score": 0.8168574401664932,
+      "support": 897.0
+    },
+    "run_bash": {
+      "precision": 0.7777777777777778,
+      "recall": 0.767337807606264,
+      "f1-score": 0.7725225225225225,
+      "support": 894.0
+    },
+    "run_tests": {
+      "precision": 0.7412513255567338,
+      "recall": 0.7656078860898138,
+      "f1-score": 0.7532327586206896,
+      "support": 913.0
+    },
+    "lint_or_typecheck": {
+      "precision": 0.5304740406320542,
+      "recall": 0.5934343434343434,
+      "f1-score": 0.5601907032181168,
+      "support": 396.0
+    },
+    "ask_user": {
+      "precision": 0.62890625,
+      "recall": 0.6086956521739131,
+      "f1-score": 0.6186359269932757,
+      "support": 529.0
+    },
+    "plan_task": {
+      "precision": 0.6241758241758242,
+      "recall": 0.5941422594142259,
+      "f1-score": 0.6087888531618435,
+      "support": 478.0
+    },
+    "web_search": {
+      "precision": 0.6162790697674418,
+      "recall": 0.676595744680851,
+      "f1-score": 0.6450304259634888,
+      "support": 235.0
+    },
+    "respond_only": {
+      "precision": 0.9979013641133263,
+      "recall": 1.0,
+      "f1-score": 0.9989495798319328,
+      "support": 951.0
+    },
+    "accuracy": 0.7059867304428329,
+    "macro avg": {
+      "precision": 0.7063382317644171,
+      "recall": 0.7146540157169806,
+      "f1-score": 0.7054274404198732,
+      "support": 12962.0
+    },
+    "weighted avg": {
+      "precision": 0.7255521807003001,
+      "recall": 0.7059867304428329,
+      "f1-score": 0.7093430186799923,
+      "support": 12962.0
+    }
+  },
+  "top_confusions": [
+    {
+      "true": "grep_search",
+      "predicted": "read_file",
+      "count": 531
+    },
+    {
+      "true": "read_file",
+      "predicted": "list_directory",
+      "count": 330
+    },
+    {
+      "true": "grep_search",
+      "predicted": "list_directory",
+      "count": 282
+    },
+    {
+      "true": "edit_file",
+      "predicted": "apply_patch",
+      "count": 229
+    },
+    {
+      "true": "read_file",
+      "predicted": "grep_search",
+      "count": 211
+    },
+    {
+      "true": "glob_pattern",
+      "predicted": "read_file",
+      "count": 208
+    },
+    {
+      "true": "list_directory",
+      "predicted": "read_file",
+      "count": 189
+    },
+    {
+      "true": "glob_pattern",
+      "predicted": "list_directory",
+      "count": 152
+    },
+    {
+      "true": "plan_task",
+      "predicted": "ask_user",
+      "count": 142
+    },
+    {
+      "true": "ask_user",
+      "predicted": "plan_task",
+      "count": 134
+    },
+    {
+      "true": "run_bash",
+      "predicted": "run_tests",
+      "count": 119
+    },
+    {
+      "true": "run_tests",
+      "predicted": "lint_or_typecheck",
+      "count": 119
+    },
+    {
+      "true": "apply_patch",
+      "predicted": "edit_file",
+      "count": 102
+    },
+    {
+      "true": "lint_or_typecheck",
+      "predicted": "run_tests",
+      "count": 98
+    },
+    {
+      "true": "run_tests",
+      "predicted": "run_bash",
+      "count": 86
+    },
+    {
+      "true": "read_file",
+      "predicted": "glob_pattern",
+      "count": 81
+    },
+    {
+      "true": "list_directory",
+      "predicted": "grep_search",
+      "count": 81
+    },
+    {
+      "true": "run_bash",
+      "predicted": "lint_or_typecheck",
+      "count": 75
+    },
+    {
+      "true": "glob_pattern",
+      "predicted": "grep_search",
+      "count": 74
+    },
+    {
+      "true": "grep_search",
+      "predicted": "glob_pattern",
+      "count": 67
+    },
+    {
+      "true": "ask_user",
+      "predicted": "web_search",
+      "count": 60
+    },
+    {
+      "true": "lint_or_typecheck",
+      "predicted": "run_bash",
+      "count": 56
+    },
+    {
+      "true": "web_search",
+      "predicted": "ask_user",
+      "count": 40
+    },
+    {
+      "true": "list_directory",
+      "predicted": "glob_pattern",
+      "count": 32
+    },
+    {
+      "true": "plan_task",
+      "predicted": "web_search",
+      "count": 32
+    },
+    {
+      "true": "web_search",
+      "predicted": "plan_task",
+      "count": 25
+    },
+    {
+      "true": "grep_search",
+      "predicted": "run_bash",
+      "count": 16
+    },
+    {
+      "true": "edit_file",
+      "predicted": "write_file",
+      "count": 15
+    },
+    {
+      "true": "read_file",
+      "predicted": "run_bash",
+      "count": 10
+    },
+    {
+      "true": "grep_search",
+      "predicted": "edit_file",
+      "count": 9
+    },
+    {
+      "true": "glob_pattern",
+      "predicted": "run_bash",
+      "count": 9
+    },
+    {
+      "true": "edit_file",
+      "predicted": "run_bash",
+      "count": 9
+    },
+    {
+      "true": "grep_search",
+      "predicted": "lint_or_typecheck",
+      "count": 8
+    },
+    {
+      "true": "plan_task",
+      "predicted": "list_directory",
+      "count": 8
+    },
+    {
+      "true": "glob_pattern",
+      "predicted": "run_tests",
+      "count": 7
+    },
+    {
+      "true": "grep_search",
+      "predicted": "run_tests",
+      "count": 6
+    },
+    {
+      "true": "grep_search",
+      "predicted": "plan_task",
+      "count": 6
+    },
+    {
+      "true": "edit_file",
+      "predicted": "read_file",
+      "count": 6
+    },
+    {
+      "true": "list_directory",
+      "predicted": "run_tests",
+      "count": 5
+    },
+    {
+      "true": "edit_file",
+      "predicted": "glob_pattern",
+      "count": 5
+    }
+  ]
+}

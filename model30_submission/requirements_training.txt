@@ -1,0 +1,7 @@
+# Local training environment only. The final submission requirements.txt is empty.
+torch
+transformers==4.46.3
+numpy
+scikit-learn
+safetensors
+sentencepiece==0.1.99
